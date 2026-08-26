@@ -1,2 +1,5 @@
 # Texto do arquivo do curso GitHub FGV
 # arquivo notas.Txt 
+# Sobre o apóstolo pedro
+printf "Pedro, pedra e pastor"
+printf "honesto, sincero, comprometido, transparente"
